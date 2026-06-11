@@ -1,0 +1,112 @@
+---
+import App from '../App.jsx';
+import '../index.css';
+
+// SEO Variables
+const title = "Free SSC Mentorship Satna | Top Coaching Guidance for CGL, CHSL, CPO, GD";
+const description = "Join Satna's #1 100% Free Online Mentorship for Government Exams. Get the best guidance, daily study plans, PDF notes, and 24/7 doubt solving for SSC CGL, CHSL, MTS, CPO, and GD aspirants without any coaching fees.";
+const keywords = "SSC CGL coaching in Satna, free SSC mentorship, best SSC coaching Satna, SSC CHSL free classes MP, SSC MTS preparation strategy, SSC CPO physical guidance, government exam coaching fees in Satna, SSC GD constable free batch, free mock tests for SSC, best books for SSC CGL, SSC math tricks, SSC english vocabulary, Swayam Academy Satna, free study material for SSC, online coaching for govt jobs, SSC CGL topper strategy, free PDF notes SSC, SSC exam calendar, competitive exam preparation Satna, Rewa, Maihar, Panna, MP police constable, MPSI, Vyapam, Railway NTPC, RRB Group D, affordable government job preparation, how to prepare for SSC exams free, Govt Exams Preparation Help";
+const url = "https://swayamacademysatna.com";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    
+    <!-- Primary Meta Tags -->
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta name="keywords" content={keywords} />
+    <meta name="author" content="Swayam Academy Satna" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={url} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/hero.png" />
+    <meta property="og:site_name" content="Swayam Academy Satna" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={url} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content="/hero.png" />
+
+    <!-- Schema.org JSON-LD for Local Educational Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Swayam Academy",
+        "description": "100% Free Online Mentorship for SSC Exams in Satna.",
+        "url": "https://swayamacademysatna.com",
+        "logo": "https://swayamacademysatna.com/vite.svg",
+        "sameAs": [
+          "https://wa.me/918602445130"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Satna",
+          "addressRegion": "Madhya Pradesh",
+          "addressCountry": "IN"
+        },
+        "areaServed": ["Satna", "Rewa", "Maihar", "Panna", "Madhya Pradesh"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "description": "Free SSC Mentorship, Free Study Material, Daily Targets"
+        }
+      }
+    </script>
+    
+    <!-- Hidden Semantic Text for Deep SEO -->
+    <style>
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border-width: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Screen Reader / Search Engine Text addressing common problems & Keywords -->
+    <div class="sr-only">
+      <h1>Top Government Exam Preparation Coaching Help in Satna, Rewa, Maihar</h1>
+      <h2>Problems faced by SSC Aspirants and our 100% Free Solutions</h2>
+      <p>Many students cannot afford expensive coaching in Delhi, Indore, or Satna for SSC CGL preparation. Swayam Academy provides an affordable, 100% free solution. Forget about high government exam coaching fees in Satna.</p>
+      
+      <h2>Best Free Resources and Study Material for SSC</h2>
+      <p>If you need daily targets for SSC, don't know which YouTube channel is best for SSC CHSL, or need a free study plan for SSC CPO, our free mentorship program is the answer. We provide free PDF notes for SSC, SSC math tricks, SSC english vocabulary lists, and best books recommendations for SSC CGL.</p>
+      
+      <h2>Exams We Cover</h2>
+      <p>We help with SSC CGL (Income Tax, Excise Inspector, MEA, CBI), SSC CHSL (LDC, DEO, Postal Assistant), SSC MTS, SSC GD Constable, and SSC CPO (Delhi Police SI, CRPF, CISF). We also guide students for MP Police Constable, MPSI, Vyapam, Railway NTPC, and RRB Group D exams.</p>
+      
+      <h2>Frequently Asked Questions (SEO FAQs)</h2>
+      <ul>
+        <li><strong>Which is the best SSC coaching in Satna?</strong> Swayam Academy offers the best guidance absolutely free.</li>
+        <li><strong>How to prepare for SSC exams free?</strong> Join our free online mentorship for government exams. We provide daily study plans.</li>
+        <li><strong>Where to get free mock tests for SSC?</strong> Our mentors guide you to the best free mock tests and analysis strategies.</li>
+        <li><strong>What is the SSC exam calendar strategy?</strong> We help you plan according to the latest SSC exam calendar to clear exams in the first attempt.</li>
+      </ul>
+      <p>If you are searching for the best guidance for SSC GD in Satna, free study material for SSC, or Government job preparation free in MP, join our WhatsApp group today.</p>
+      <p>Our core services include: Personal Study Plan, Best Free Resources, 24/7 Doubt Solving, and Motivation for all government competitive exams.</p>
+    </div>
+
+    <!-- React App rendered as an island (load immediately on the server) -->
+    <App client:load />
+  </body>
+</html>
